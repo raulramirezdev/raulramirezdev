@@ -1,94 +1,22 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f6feb&height=180&section=header&text=Raul%20Ramirez&fontSize=52&fontColor=ffffff&animation=fadeIn"/>
-
-<br>
-
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=18&pause=3000&color=58A6FF&center=true&vCenter=true&width=500&lines=developer;building+projects;learning+every+day" />
-</p>
-
-</div>
-
----
-
-## about
-
-```js
-const raul = {
-    location: "Spain",
-
-    code: [
-        "JavaScript",
-        "Python",
-        "HTML",
-        "CSS"
-    ],
-
-    interests: [
-        "backend",
-        "web development",
-        "automation",
-        "music"
-    ]
-};
-```
-
-I like building projects, learning new technologies and improving little by little every day.
-
-Currently focused on becoming a better fullstack developer and creating things I'm proud of.
-
----
-
-## stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,python,nodejs,mysql,git,github,vscode" />
-
-</div>
-
----
-
-## stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=TU_USUARIO&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TU_USUARIO&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117"/>
-
-</div>
-
----
-
-## current focus
-
-```txt
-building better projects
-improving backend skills
-learning modern technologies
-staying consistent
-```
-
----
-
-<div align="center">
-
-<a href="https://github.com/TU_USUARIO">
-<img src="https://img.shields.io/badge/github-0d1117?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://instagram.com/TU_USUARIO">
-<img src="https://img.shields.io/badge/instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-small progress is still progress
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f1f1f,100:737373&height=200&section=header&text=Raúl%20Ramírez%20Domínguez&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Desarrollador%20Java%20Full%20Stack%20·%20Estudiante%20de%202º%20DAM&descAlignY=58&descSize=16" width="100%"/> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1000&color=A0A0A0&center=true&vCenter=true&width=600&lines=Spring+Boot+%2B+Angular+%F0%9F%9A%80;APIs+REST+y+apps+web+completas;Ahora+construyendo+LastCall+%F0%9F%8C%99;Buscando+pr%C3%A1cticas+en+desarrollo+de+software" alt="Typing SVG"/> </a> </p> <p align="center"> <a href="mailto:rarado270307@gmail.com"><img src="https://img.shields.io/badge/Email-rarado270307@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a> <img src="https://img.shields.io/badge/Sevilla-España-3d3d3d?style=for-the-badge&logo=googlemaps&logoColor=white"/> <img src="https://komarev.com/ghpvc/?username=Raul2703&style=for-the-badge&color=737373&label=VISITAS"/> </p>
+👨‍💻 Sobre mí
+java
+public class Raul {
+    String estudios   = "2º DAM · Salesianos de Triana";
+    String[] focus    = {"Backend con Java y Spring Boot", "Frontend con Angular"};
+    String ahora      = "Desarrollando LastCall (Angular + Laravel + Flutter)";
+    String busco      = "Prácticas en una empresa de desarrollo de software";
+    String[] idiomas  = {"Español (nativo)", "Inglés (B2 Cambridge)", "Francés (básico)"};
+}
+🛠️ Stack técnico
+<p align="center"> <img src="https://skillicons.dev/icons?i=java,spring,laravel,angular,flutter,dart,ts,js,html,css,bootstrap,git,github&perline=7" /> </p> <p align="center"> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/> <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white"/> <img src="https://img.shields.io/badge/API_REST-555555?style=flat-square"/> <img src="https://img.shields.io/badge/ng--bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white"/> <img src="https://img.shields.io/badge/Git_branching-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Kanban-0052CC?style=flat-square&logo=trello&logoColor=white"/> </p>
+🚀 Proyectos destacados
+<table> <tr> <td width="50%" valign="top"> <h3>🌙 LastCall</h3> <img src="https://img.shields.io/badge/en_desarrollo-orange?style=flat-square"/> <p>Proyecto intermodular: panel de administración web, API y app móvil para reservar en discotecas y eventos a través de sus RRPP.</p> <p><code>Angular</code> <code>Laravel</code> <code>Flutter</code></p> <a href="https://github.com/Raul2703/LastCall-web">Web</a> · <a href="https://github.com/Raul2703/LastCall-API">API</a> · <a href="https://github.com/Raul2703/LastCall-app">App</a> </td> <td width="50%" valign="top"> <h3>🏢 CoworkSpace</h3> <img src="https://img.shields.io/badge/web_app-green?style=flat-square"/> <p>Plataforma de reservas de coworking con login por roles, panel de admin con analítica, gestión de reservas y exportación a PDF.</p> <p><code>Spring Boot</code> <code>Spring Security</code> <code>Thymeleaf</code> <code>Bootstrap</code></p> </td> </tr> <tr> <td width="50%" valign="top"> <h3>🎬 Gestión de Películas</h3> <img src="https://img.shields.io/badge/API_REST-blue?style=flat-square"/> <p>API REST con CRUD y arquitectura por capas. Trabajo con una rama por funcionalidad y tablero Kanban.</p> <p><code>Spring Boot</code> <code>Java</code> <code>Git</code></p> <a href="https://github.com/Raul2703/GestionDePeliculasV2">Ver repositorio</a> </td> <td width="50%" valign="top"> <h3>🎟️ Bottom Members</h3> <img src="https://img.shields.io/badge/en_desarrollo-orange?style=flat-square"/> <p>Programa de socios con QR personal, puntos y premios para un local de ocio de Sevilla.</p> <p><code>Spring Boot</code> <code>Thymeleaf</code></p> </td> </tr> </table>
+🎓 Formación y experiencia
+		
+🎓	CFGS Desarrollo de Aplicaciones Multiplataforma · Salesianos de Triana	2025 – actualidad
+🎓	Bachillerato de Ciencias y Tecnología · I.E.S. Palomares	2023 – 2025
+💼	Prácticas · Viñafiel S.L.	feb. 2026 – mar. 2026
+💼	Relaciones Públicas · Bottom Club (Sevilla)	actualidad
+📊 Estadísticas
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raul2703&show_icons=true&theme=dark&hide_border=true&bg_color=1f1f1f&title_color=ffffff&icon_color=a0a0a0&text_color=d0d0d0"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raul2703&layout=compact&theme=dark&hide_border=true&bg_color=1f1f1f&title_color=ffffff&text_color=d0d0d0"/> </p> <p align="center"> <img src="https://streak-stats.demolab.com?user=Raul2703&theme=dark&hide_border=true&background=1f1f1f&ring=a0a0a0&fire=ffffff&currStreakLabel=ffffff"/> </p> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:737373,100:1f1f1f&height=100&section=footer" width="100%"/>
